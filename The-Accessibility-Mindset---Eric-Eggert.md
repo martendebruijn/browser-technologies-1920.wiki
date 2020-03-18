@@ -1,0 +1,1 @@
+# [The Accessibility Mindset - Eric Eggert](https://24ways.org/2015/the-accessibility-mindset/)
