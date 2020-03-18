@@ -23,11 +23,11 @@ Als ik via de [Web Developer Extentie](https://chrome.google.com/webstore/detail
 
 ##### Overview pagina zonder afbeeldingen
 
-![Overview page without img](/img/overview-without-img.png)
+[[/img/overview-without-img.png]]
 
 ##### Detail pagina zonder afbeeldingen
 
-![Detail page without img](/img/detail-without-img.png)
+[[/img/detail-without-img.png]]
 
 ### Oplossing
 
@@ -46,8 +46,8 @@ Een oplossing voor wanneer custom fonts niet laden / zijn uitgezet, zijn het geb
 ### Kleur
 
 Leesbaarheid is belangrijk, de leesbaarheid hangt onderandere erg af van het contrast tussen de kleur van de achtergrond en die van de voorgrond. Dit kan men testen m.b.v. websites als:
-[Hele pagina - Check My Colours](https://www.checkmycolours.com/)
-[Kleuren tester (handige tool voor bij het ontwerpen) - Colorable](https://colorable.jxnblk.com/)
+* [Hele pagina - Check My Colours](https://www.checkmycolours.com/)
+* [Kleuren tester (handige tool voor bij het ontwerpen) - Colorable](https://colorable.jxnblk.com/)
 
 Wanneer ik mijn web applicatie in de checkmycolours zet, komt eruit dat al mijn elementen een goed contrast heeft.
 
@@ -61,47 +61,47 @@ Met de [Colorblinding Extentie](https://chrome.google.com/webstore/detail/colorb
 
 ##### ColorBlinding menu
 
-![Colorblinding menu](/img/colorblinding.png)
+[[/img/colorblinding.png]]
 
 ##### Normal view
 
-![Normal](/img/normal.png)
+[[/img/normal.png]]
 
 ##### Red Blind
 
-![Red Blind](/img/red-blind.png)
+[[/img/red-blind.png]]
 
 ##### Green Blind
 
-![Green Blind](/img/green-blind.png)
+[[/img/green-blind.png]]
 
 ##### Blue Blind
 
-![Blue Blind](/img/blue-blind.png)
+[[/img/blue-blind.png]]
 
 ##### Red Weak
 
-![Red Weak](/img/red-weak.png)
+[[/img/red-weak.png]]
 
 ##### Green Weak
 
-![Green weak](/img/green-weak.png)
+[[/img/green-weak.png]]
 
 ##### Blue Weak
 
-![Blue weak](/img/blue-weak.png)
+[[/img/blue-weak.png]]
 
 ##### Monochromacy
 
-![Monochromacy](/img/mono.png)
+[[/img/mono.png]]
 
 ##### Blue Cone Monochromacy
 
-![Blue Cone Monochromacy](/img/blue-cone-mono.png)
+[[/img/blue-cone-mono.png]]
 
 ##### Detail page with colorblindness
 
-![Detail page with colorblindness](/img/detail-c-blind.png)
+[[/img/detail-c-blind.png]]
 
 ### Oplossing
 
@@ -119,7 +119,7 @@ Wanneer niet het geval is dat je web app / website goed werkt zonder muis of tra
 
 ## 5. Breedband internet uitzetten
 
-Als men op een traag netwerk zit, wordt wanneer de app aan het laden is een loader getoont. Daarna laad hij de overzichtpagina, zonder afbeeldingen, prima. Om de afbeeldingen te laden heeft hij erg veel tijd voor nodig.
+Als men op een traag netwerk zit, wordt wanneer de app aan het laden is een loader getoond. Daarna laad hij de overzichtpagina, zonder afbeeldingen, prima. Om de afbeeldingen te laden heeft hij erg veel tijd voor nodig.
 
 ### Oplossing
 
@@ -131,7 +131,7 @@ Mijn gehele website (behalve de h1 aan de bovenkant van de pagina) wordt via Jav
 
 ##### De webapp zonder JavaScript
 
-![Without JavaScript](/img/without-js.png)
+[[/img/without-js.png]]
 
 ### Oplossing
 
@@ -155,11 +155,11 @@ In Firefox werkt alles hetzelfde.
 
 ##### Keuzemenu Firefox
 
-![Keuzemenu Firefox](/img/firefox-1.png)
+[[/img/firefox-1.png]]
 
 ##### Overview pagina Firefox
 
-![Overview pagina Firefox](/img/firefox-2.png)
+[[/img/firefox-2.png]]
 
 ## Safari
 
@@ -167,11 +167,11 @@ Ook in Safari werkt de web applicatie op dezelfde manier.
 
 ##### Keuzemenu Safari
 
-![Keuzemenu Safari](/img/safari-1.png)
+[[/img/safari-1.png]]
 
 ##### Overview pagina Safari
 
-![Overview pagina Safari](/img/safari-2.png)
+[[/img/safari-2.png]]
 
 ## Screenreader
 
