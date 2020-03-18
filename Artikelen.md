@@ -7,6 +7,6 @@
 - [Accessibility through semantic HTML - Laura Kalbag](https://github.com/martendebruijn/browser-technologies-1920/wiki/Accessibility-Through-Semantic-HTML---Laura-Kalbag)
 - [The Accessibility Mindset - Eric Eggert](https://github.com/martendebruijn/browser-technologies-1920/wiki/The-Accessibility-Mindset---Eric-Eggert)
 - [The Role of Enhancement in Web Design - Raluca Budiu](https://github.com/martendebruijn/browser-technologies-1920/wiki/The-Role-of-Enhancement-in-Web-Design---Raluca-Budiu)
-- [A Theory of User Delight: Why Usability Is the Foundation for Delightful Experiences - Therese Fessenden](./theory-user-delight.md)
+- [A Theory of User Delight: Why Usability Is the Foundation for Delightful Experiences - Therese Fessenden](https://github.com/martendebruijn/browser-technologies-1920/wiki/theory-user-delight)
 - [Progressive Enhancement and Data Visualizations - Chris Coyier](https://github.com/martendebruijn/browser-technologies-1920/wiki/Progressive-Enhancement-and-Data-Visualizations---Chris-Coyier)
 - [Make the Web Work For Everyone](https://github.com/martendebruijn/browser-technologies-1920/wiki/Make-the-Web-Work-For-Everyone)
