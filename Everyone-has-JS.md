@@ -2,7 +2,7 @@
 
 - Alle gebruikers zijn non-JavaScript tot dat de JavaScript is ingeladen.
 - Als de internet-verbinding weg gaat voordat JavaScript laad, dan is er geen JavaScript.
-  \*Hoe vaak heb je gehad dat een mobiel browser blijft hangen op laden en meteen laad wanneer er herladen wordt?
+- Hoe vaak heb je gehad dat een mobiel browser blijft hangen op laden en meteen laad wanneer er herladen wordt?
 - De firewall van een bedrijf kan JavaScript blokkeren.
 - Je internetprovider kan JavaScript blokkeren en advertenties aan je script toevoegen.
 - Microbrowsers: iedere keer als iemand jouw URL plakt in een chat-app of social media en het laat een preview zien, gaan niet wachten op een 2MB Client app om te laden.
