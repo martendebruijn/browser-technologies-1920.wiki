@@ -27,3 +27,7 @@ There are two types of delight that users may experience when they interact with
 Users who experience deep delight will be more likely to recommend the product or service to a friend, and to become a passionate return user.\
 
 Building a product that works as expected, and meets user needs at the right time and place.
+
+## Prioritizing delight
+
+Users remember the bad more than the good. If your product or service lacks basic functionality and reliability, delightful features will likely fail to provide any sustainable benefit to your user base. If your product has good usability, half the battle has been won.
